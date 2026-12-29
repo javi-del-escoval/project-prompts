@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Draw a writing, skill or coding prompt.">
+  <meta name="color-scheme" content="light">
+  <title>Prompt Drawer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/ui.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Prompt Drawer</h1>
+
+    <div class="categories" role="group" aria-label="Category">
+      <button type="button" data-category="writing" aria-pressed="false">Writing</button>
+      <button type="button" data-category="skill" aria-pressed="false">Skill Learning</button>
+      <button type="button" data-category="coding" aria-pressed="false">Coding</button>
+    </div>
+
+    <button type="button" id="draw" disabled>Draw prompt</button>
+
+    <p id="status" role="status">Choose a category.</p>
+
+    <div aria-live="polite">
+      <article id="card" hidden>
+        <h2 id="title"></h2>
+        <p id="meta"></p>
+        <p id="prompt"></p>
+        <section id="restrictions-section">
+          <h3>Restrictions</h3>
+          <ul id="restrictions"></ul>
+        </section>
+        <ul id="tags" aria-label="Tags"></ul>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

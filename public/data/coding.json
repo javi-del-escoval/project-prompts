@@ -1,0 +1,50 @@
+[
+  {
+    "id": "coding-001",
+    "category": "coding",
+    "title": "Tidy my downloads",
+    "prompt": "Write a Python script that sorts a folder of files into subfolders by type, with a dry-run mode.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Never overwrite a file"
+    ]
+  },
+  {
+    "id": "coding-002",
+    "category": "coding",
+    "title": "Keyboard-only memory game",
+    "prompt": "Build a card matching game in React that can be played without a mouse.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "No UI libraries",
+      "No AI assistance"
+    ]
+  },
+  {
+    "id": "coding-003",
+    "category": "coding",
+    "title": "Out of the comfort zone: Game of Life in SQL",
+    "prompt": "Compute successive generations of Conway's Game of Life using SQLite.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "sql",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Use one recursive query or one query per generation",
+      "No loops in another language except to print"
+    ]
+  }
+]

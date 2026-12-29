@@ -1,0 +1,47 @@
+[
+  {
+    "id": "skill-001",
+    "category": "skill",
+    "title": "Three knots",
+    "prompt": "Learn the bowline, the clove hitch and the trucker's hitch. Tie each one from memory and use one on something real.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "practical"
+    ],
+    "restrictions": [
+      "Check your work only after each attempt"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-002",
+    "category": "skill",
+    "title": "Draw what you see",
+    "prompt": "Sketch your own non-dominant hand three times, spending longer on each attempt.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "No erasing"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-003",
+    "category": "skill",
+    "title": "A phone call in another language",
+    "prompt": "Learn to greet someone, order a meal and say goodbye in a language you don't know, then record yourself doing all three.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "language"
+    ],
+    "restrictions": [
+      "No reading from notes in the recording"
+    ],
+    "estimatedCostUSD": 0
+  }
+]

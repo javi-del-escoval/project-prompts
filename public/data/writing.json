@@ -1,0 +1,48 @@
+[
+  {
+    "id": "writing-001",
+    "category": "writing",
+    "title": "The last voicemail",
+    "prompt": "Write a story told entirely through voicemails left for someone who never picks up.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "No more than 400 words",
+      "Never state why they don't answer"
+    ]
+  },
+  {
+    "id": "writing-002",
+    "category": "writing",
+    "title": "Instructions for a stranger",
+    "prompt": "Explain how to make your favourite drink to someone who has never seen a kitchen.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "nonfiction",
+      "clarity"
+    ],
+    "restrictions": [
+      "No sentence longer than 15 words"
+    ]
+  },
+  {
+    "id": "writing-003",
+    "category": "writing",
+    "title": "Argue the other side",
+    "prompt": "Pick an opinion you hold and write the strongest honest case against it.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "essay",
+      "argument"
+    ],
+    "restrictions": [
+      "No straw men",
+      "End without rebutting it"
+    ]
+  }
+]
