@@ -40,11 +40,1036 @@
     "estimatedMinutes": 120,
     "tags": [
       "sql",
-      "puzzle"
+      "puzzle",
+      "comfort-zone"
     ],
     "restrictions": [
       "Use one recursive query or one query per generation",
       "No loops in another language except to print"
+    ]
+  },
+  {
+    "id": "coding-004",
+    "category": "coding",
+    "title": "Dice roller",
+    "prompt": "Write a script that rolls dice given notation such as 3d6+2.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Reject bad input clearly"
+    ]
+  },
+  {
+    "id": "coding-005",
+    "category": "coding",
+    "title": "Password generator",
+    "prompt": "Generate passphrases from a word list, with a chosen number of words.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Use the secrets module"
+    ]
+  },
+  {
+    "id": "coding-006",
+    "category": "coding",
+    "title": "Counter with history",
+    "prompt": "Build a counter with undo and redo.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "No state libraries"
+    ]
+  },
+  {
+    "id": "coding-007",
+    "category": "coding",
+    "title": "Tip splitter",
+    "prompt": "Build a bill splitter that handles rounding so the shares add up exactly.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Work in whole cents"
+    ]
+  },
+  {
+    "id": "coding-008",
+    "category": "coding",
+    "title": "Word frequency",
+    "prompt": "Report the twenty most common words in a text file.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Ignore case and punctuation",
+      "Stream the file line by line"
+    ]
+  },
+  {
+    "id": "coding-009",
+    "category": "coding",
+    "title": "Theme switcher",
+    "prompt": "Build a settings panel that switches theme and text size and remembers both.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "No UI libraries"
+    ]
+  },
+  {
+    "id": "coding-010",
+    "category": "coding",
+    "title": "Unit converter",
+    "prompt": "Build a converter for length, weight and temperature that updates as you type.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "One source of truth for the value"
+    ]
+  },
+  {
+    "id": "coding-011",
+    "category": "coding",
+    "title": "Bulk renamer",
+    "prompt": "Rename files using a pattern, with a preview before anything changes.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Require a confirm flag to write",
+      "Never overwrite"
+    ]
+  },
+  {
+    "id": "coding-012",
+    "category": "coding",
+    "title": "FizzBuzz, another way",
+    "prompt": "Solve FizzBuzz in a language you have never written.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "puzzle",
+      "comfort-zone"
+    ],
+    "restrictions": [
+      "No copying from examples of FizzBuzz"
+    ]
+  },
+  {
+    "id": "coding-013",
+    "category": "coding",
+    "title": "Shell one-liners",
+    "prompt": "Using only your terminal, find the five largest files in a folder tree. Explain each part.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "comfort-zone",
+      "cli"
+    ],
+    "restrictions": [
+      "No Python",
+      "Read the built-in help first"
+    ]
+  },
+  {
+    "id": "coding-014",
+    "category": "coding",
+    "title": "CSS-only tabs",
+    "prompt": "Build a tabbed panel with HTML and CSS only.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "css",
+      "comfort-zone"
+    ],
+    "restrictions": [
+      "No JavaScript",
+      "Keyboard users can switch tabs"
+    ]
+  },
+  {
+    "id": "coding-015",
+    "category": "coding",
+    "title": "Pomodoro timer",
+    "prompt": "Build a work and break timer that stays accurate in a background tab.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Compute from timestamps, not tick counts"
+    ]
+  },
+  {
+    "id": "coding-016",
+    "category": "coding",
+    "title": "Todo without a mouse",
+    "prompt": "Build a list where items can be added, reordered and removed by keyboard.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "Manage focus after deleting"
+    ]
+  },
+  {
+    "id": "coding-017",
+    "category": "coding",
+    "title": "Debounced search",
+    "prompt": "Filter a large local list as the user types, highlighting matches.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Write your own debounce hook",
+      "No innerHTML"
+    ]
+  },
+  {
+    "id": "coding-018",
+    "category": "coding",
+    "title": "Form with validation",
+    "prompt": "Build a sign-up form with useful error messages. It submits nowhere.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "No form libraries",
+      "Errors linked to their fields"
+    ]
+  },
+  {
+    "id": "coding-019",
+    "category": "coding",
+    "title": "Expense tracker CLI",
+    "prompt": "Record expenses to CSV and summarise them by month.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Use decimal for money",
+      "Include tests"
+    ]
+  },
+  {
+    "id": "coding-020",
+    "category": "coding",
+    "title": "Markdown subset parser",
+    "prompt": "Convert headings, bold and lists from Markdown to HTML.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "No Markdown libraries",
+      "Escape HTML in input"
+    ]
+  },
+  {
+    "id": "coding-021",
+    "category": "coding",
+    "title": "Tiny web server API",
+    "prompt": "Serve a small JSON API for a reading list.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "web"
+    ],
+    "restrictions": [
+      "Use http.server only",
+      "Local use only"
+    ]
+  },
+  {
+    "id": "coding-022",
+    "category": "coding",
+    "title": "SQLite library",
+    "prompt": "Model books and loans, then answer who has overdue books.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "sql"
+    ],
+    "restrictions": [
+      "Parameterised queries only"
+    ]
+  },
+  {
+    "id": "coding-023",
+    "category": "coding",
+    "title": "Tic-tac-toe opponent",
+    "prompt": "Write an unbeatable opponent using minimax.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Explain it in a docstring",
+      "Test that it never loses"
+    ]
+  },
+  {
+    "id": "coding-024",
+    "category": "coding",
+    "title": "Maze generator",
+    "prompt": "Generate a random maze and print it with text characters.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Every cell must be reachable",
+      "Accept a seed"
+    ]
+  },
+  {
+    "id": "coding-025",
+    "category": "coding",
+    "title": "Typing speed test",
+    "prompt": "Measure words per minute and accuracy on a passage you supply.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Start timing on the first key"
+    ]
+  },
+  {
+    "id": "coding-026",
+    "category": "coding",
+    "title": "Flashcards with spacing",
+    "prompt": "Build flashcards that show weak cards more often.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Keep the scheduling in a pure function",
+      "Test it"
+    ]
+  },
+  {
+    "id": "coding-027",
+    "category": "coding",
+    "title": "Snake",
+    "prompt": "Build Snake playable with keyboard and touch.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "game"
+    ],
+    "restrictions": [
+      "No game libraries",
+      "Pause when the tab is hidden"
+    ]
+  },
+  {
+    "id": "coding-028",
+    "category": "coding",
+    "title": "Log analyser",
+    "prompt": "Summarise a log file you generate yourself: errors per hour and top messages.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python"
+    ],
+    "restrictions": [
+      "Use generators",
+      "Handle malformed lines"
+    ]
+  },
+  {
+    "id": "coding-029",
+    "category": "coding",
+    "title": "Canvas fireworks",
+    "prompt": "Animate fireworks on a canvas in plain JavaScript.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "comfort-zone",
+      "web"
+    ],
+    "restrictions": [
+      "No libraries",
+      "Respect reduced motion"
+    ]
+  },
+  {
+    "id": "coding-030",
+    "category": "coding",
+    "title": "Terminal in Go",
+    "prompt": "Write a small word counter in Go.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "cli"
+    ],
+    "restrictions": [
+      "Official documentation only",
+      "No third-party packages"
+    ]
+  },
+  {
+    "id": "coding-031",
+    "category": "coding",
+    "title": "Regex crossword checker",
+    "prompt": "Define a small crossword whose clues are regular expressions and check solutions.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "At least a 3x3 grid"
+    ]
+  },
+  {
+    "id": "coding-032",
+    "category": "coding",
+    "title": "Life on a canvas",
+    "prompt": "Build Conway's Game of Life with play, step and draw controls.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "game"
+    ],
+    "restrictions": [
+      "Separate the rules from rendering"
+    ]
+  },
+  {
+    "id": "coding-033",
+    "category": "coding",
+    "title": "Bytecode detective",
+    "prompt": "Use the dis module to compare two ways of building a list and explain the difference.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "comfort-zone"
+    ],
+    "restrictions": [
+      "Measure with timeit before concluding"
+    ]
+  },
+  {
+    "id": "coding-034",
+    "category": "coding",
+    "title": "Build your own useState",
+    "prompt": "Implement a toy version of useState and useEffect in plain JavaScript.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Do not read React's source",
+      "Test dependency changes"
+    ]
+  },
+  {
+    "id": "coding-035",
+    "category": "coding",
+    "title": "Accessible autocomplete",
+    "prompt": "Build a combobox that works by keyboard and with a screen reader.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "Follow the ARIA combobox pattern",
+      "No component libraries"
+    ]
+  },
+  {
+    "id": "coding-036",
+    "category": "coding",
+    "title": "Interpreter for tiny maths",
+    "prompt": "Evaluate expressions with variables, brackets and precedence.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Never use eval",
+      "Write the tokeniser yourself"
+    ]
+  },
+  {
+    "id": "coding-037",
+    "category": "coding",
+    "title": "Version control, miniature",
+    "prompt": "Build commit and checkout for a folder using file hashes.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Work only inside a temporary folder",
+      "Include tests"
+    ]
+  },
+  {
+    "id": "coding-038",
+    "category": "coding",
+    "title": "Chat over sockets",
+    "prompt": "Write a chat server and client for several users on your own machine.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "python",
+      "web"
+    ],
+    "restrictions": [
+      "Bind to localhost only",
+      "Use asyncio"
+    ]
+  },
+  {
+    "id": "coding-039",
+    "category": "coding",
+    "title": "Rust guessing game plus",
+    "prompt": "Write a number guessing game in Rust, then add a high score file.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "cli"
+    ],
+    "restrictions": [
+      "No unwrap in the final version"
+    ]
+  },
+  {
+    "id": "coding-040",
+    "category": "coding",
+    "title": "Assembly taste",
+    "prompt": "Sum an array in an assembly language using a free online simulator.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Comment every instruction"
+    ]
+  },
+  {
+    "id": "coding-041",
+    "category": "coding",
+    "title": "Leap year without libraries",
+    "prompt": "Write and test a function that says how many days a month has.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Do not import calendar or datetime"
+    ]
+  },
+  {
+    "id": "coding-042",
+    "category": "coding",
+    "title": "Caesar cipher",
+    "prompt": "Encrypt and decrypt text with a shift given on the command line.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Preserve case and punctuation"
+    ]
+  },
+  {
+    "id": "coding-043",
+    "category": "coding",
+    "title": "Character counter",
+    "prompt": "Build a text box that shows characters and words left against a limit.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "No libraries"
+    ]
+  },
+  {
+    "id": "coding-044",
+    "category": "coding",
+    "title": "Birthday countdown",
+    "prompt": "Print the days until each date in a file of made-up birthdays.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Handle 29 February",
+      "Standard library only"
+    ]
+  },
+  {
+    "id": "coding-045",
+    "category": "coding",
+    "title": "Star rating",
+    "prompt": "Build a star rating input that works with a mouse and a keyboard.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "Use native radio inputs"
+    ]
+  },
+  {
+    "id": "coding-046",
+    "category": "coding",
+    "title": "Accordion",
+    "prompt": "Build an accordion where one or many sections can be open.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "No UI libraries",
+      "Buttons announce their state"
+    ]
+  },
+  {
+    "id": "coding-047",
+    "category": "coding",
+    "title": "Duplicate file finder",
+    "prompt": "Find files with identical contents under a folder.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "cli"
+    ],
+    "restrictions": [
+      "Compare sizes before hashing",
+      "Never delete anything"
+    ]
+  },
+  {
+    "id": "coding-048",
+    "category": "coding",
+    "title": "Retry decorator",
+    "prompt": "Write a decorator that retries a failing function with growing delays.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python"
+    ],
+    "restrictions": [
+      "Test it without really sleeping"
+    ]
+  },
+  {
+    "id": "coding-049",
+    "category": "coding",
+    "title": "Priority task queue",
+    "prompt": "Build a task scheduler that runs jobs by priority and due time.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Use heapq",
+      "Include tests"
+    ]
+  },
+  {
+    "id": "coding-050",
+    "category": "coding",
+    "title": "Schema checker",
+    "prompt": "Validate JSON records against rules you define and report every error.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python"
+    ],
+    "restrictions": [
+      "No third-party packages"
+    ]
+  },
+  {
+    "id": "coding-051",
+    "category": "coding",
+    "title": "Image to ASCII",
+    "prompt": "Convert a plain PPM image to ASCII art.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Parse the file yourself"
+    ]
+  },
+  {
+    "id": "coding-052",
+    "category": "coding",
+    "title": "Stopwatch with laps",
+    "prompt": "Build a stopwatch with laps, fastest and slowest highlighted.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Do not rely on colour alone"
+    ]
+  },
+  {
+    "id": "coding-053",
+    "category": "coding",
+    "title": "Infinite scroll, locally",
+    "prompt": "Render a list of 10,000 generated items smoothly by drawing only what is visible.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react",
+      "web"
+    ],
+    "restrictions": [
+      "No virtualisation libraries"
+    ]
+  },
+  {
+    "id": "coding-054",
+    "category": "coding",
+    "title": "Multi-step form",
+    "prompt": "Build a three-step form that keeps data when moving back and forth.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "Use useReducer"
+    ]
+  },
+  {
+    "id": "coding-055",
+    "category": "coding",
+    "title": "Kanban board",
+    "prompt": "Build a three-column board where cards move by keyboard and drag.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "No drag-and-drop libraries"
+    ]
+  },
+  {
+    "id": "coding-056",
+    "category": "coding",
+    "title": "Markdown previewer",
+    "prompt": "Build a live previewer for a small Markdown subset you define.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react"
+    ],
+    "restrictions": [
+      "No dangerouslySetInnerHTML",
+      "No Markdown libraries"
+    ]
+  },
+  {
+    "id": "coding-057",
+    "category": "coding",
+    "title": "Chess move generator",
+    "prompt": "Given a board position, list legal knight, bishop and rook moves.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Include tests",
+      "No chess libraries"
+    ]
+  },
+  {
+    "id": "coding-058",
+    "category": "coding",
+    "title": "LRU cache from scratch",
+    "prompt": "Implement a cache that evicts the least recently used item in constant time.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "puzzle"
+    ],
+    "restrictions": [
+      "No OrderedDict or lru_cache"
+    ]
+  },
+  {
+    "id": "coding-059",
+    "category": "coding",
+    "title": "Async downloader simulator",
+    "prompt": "Simulate many downloads with asyncio, limiting how many run at once.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "python"
+    ],
+    "restrictions": [
+      "No real network requests",
+      "Support cancellation"
+    ]
+  },
+  {
+    "id": "coding-060",
+    "category": "coding",
+    "title": "Reactive spreadsheet",
+    "prompt": "Build a small grid where cells can reference other cells.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "react",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Never use eval",
+      "Detect circular references"
+    ]
+  },
+  {
+    "id": "coding-061",
+    "category": "coding",
+    "title": "Haskell list puzzles",
+    "prompt": "Solve five list problems in Haskell.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Write your own recursion for at least three"
+    ]
+  },
+  {
+    "id": "coding-062",
+    "category": "coding",
+    "title": "Plain C word count",
+    "prompt": "Count lines and words of a file in C.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "cli"
+    ],
+    "restrictions": [
+      "Compile with all warnings on",
+      "Free what you allocate"
+    ]
+  },
+  {
+    "id": "coding-063",
+    "category": "coding",
+    "title": "SVG clock",
+    "prompt": "Draw a working analogue clock using SVG and plain JavaScript.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "comfort-zone",
+      "web"
+    ],
+    "restrictions": [
+      "No libraries"
+    ]
+  },
+  {
+    "id": "coding-064",
+    "category": "coding",
+    "title": "SQL window functions",
+    "prompt": "Create a small sales table and compute running totals and rankings in SQLite.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "sql",
+      "comfort-zone"
+    ],
+    "restrictions": [
+      "Window functions, not application code"
+    ]
+  },
+  {
+    "id": "coding-065",
+    "category": "coding",
+    "title": "Bash backup script",
+    "prompt": "Write a script that makes dated backups of a test folder and keeps the newest five.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "comfort-zone",
+      "cli"
+    ],
+    "restrictions": [
+      "Use Git Bash or a Linux shell",
+      "Work only on test files"
+    ]
+  },
+  {
+    "id": "coding-066",
+    "category": "coding",
+    "title": "Regex from memory",
+    "prompt": "Write patterns matching dates, hex colours and simple usernames, with test cases.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "puzzle",
+      "comfort-zone"
+    ],
+    "restrictions": [
+      "No online regex testers"
+    ]
+  },
+  {
+    "id": "coding-067",
+    "category": "coding",
+    "title": "Lua mini game",
+    "prompt": "Write a text guessing or adventure game in Lua.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "comfort-zone",
+      "game"
+    ],
+    "restrictions": [
+      "At least one table-driven feature"
+    ]
+  },
+  {
+    "id": "coding-068",
+    "category": "coding",
+    "title": "Accessible modal",
+    "prompt": "Build a dialog that traps focus, closes with Escape and returns focus.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "react",
+      "accessibility"
+    ],
+    "restrictions": [
+      "Build with the native dialog element"
+    ]
+  },
+  {
+    "id": "coding-069",
+    "category": "coding",
+    "title": "Offline notes",
+    "prompt": "Build a notes app that stores data in the browser and survives reload.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "web",
+      "react"
+    ],
+    "restrictions": [
+      "Handle storage errors",
+      "No backend"
+    ]
+  },
+  {
+    "id": "coding-070",
+    "category": "coding",
+    "title": "HTTP by hand",
+    "prompt": "Serve one page using only sockets, parsing the request yourself.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "python",
+      "web"
+    ],
+    "restrictions": [
+      "Do not use http.server",
+      "Bind to localhost only"
     ]
   }
 ]

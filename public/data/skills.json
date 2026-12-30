@@ -43,5 +43,1053 @@
       "No reading from notes in the recording"
     ],
     "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-004",
+    "category": "skill",
+    "title": "Morse code name and SOS",
+    "prompt": "Learn SOS and your own name in Morse code, then tap them out from memory.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "memory",
+      "language"
+    ],
+    "restrictions": [
+      "No looking once you start the test"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-005",
+    "category": "skill",
+    "title": "Spell it out",
+    "prompt": "Learn the NATO phonetic alphabet and spell your full address aloud without pausing.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "language",
+      "memory"
+    ],
+    "restrictions": [
+      "No notes during the final run"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-006",
+    "category": "skill",
+    "title": "Fingerspelling",
+    "prompt": "Learn the fingerspelling alphabet of a sign language and spell five words.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "language",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Pick one sign language and note which"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-007",
+    "category": "skill",
+    "title": "Ten capitals",
+    "prompt": "Learn the capitals of ten countries you could not name before.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "memory"
+    ],
+    "restrictions": [
+      "Test yourself after a 5 minute break"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-008",
+    "category": "skill",
+    "title": "Memory palace",
+    "prompt": "Memorise a list of twenty objects using a memory palace.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "memory"
+    ],
+    "restrictions": [
+      "Recite it backwards too"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-009",
+    "category": "skill",
+    "title": "Paper crane",
+    "prompt": "Fold an origami crane, then fold another without instructions.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "craft",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Use square paper"
+    ],
+    "estimatedCostUSD": 2
+  },
+  {
+    "id": "skill-010",
+    "category": "skill",
+    "title": "Coin vanish",
+    "prompt": "Learn one coin vanish and practise it in front of a mirror until it looks natural.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "performance",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Ten clean repetitions in a row"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-011",
+    "category": "skill",
+    "title": "Sew a button",
+    "prompt": "Sew on a button and mend a small tear by hand.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "practical",
+      "craft"
+    ],
+    "restrictions": [
+      "Use a real garment or scrap fabric"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-012",
+    "category": "skill",
+    "title": "Read a map",
+    "prompt": "Learn contour lines and grid references, then plan a walking route on a free topographic map.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "outdoors",
+      "practical"
+    ],
+    "restrictions": [
+      "Estimate the climb before checking it"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-013",
+    "category": "skill",
+    "title": "Shuffle properly",
+    "prompt": "Learn the riffle shuffle and the bridge.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "dexterity"
+    ],
+    "restrictions": [
+      "Twenty clean shuffles to finish"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-014",
+    "category": "skill",
+    "title": "Three-ball cascade",
+    "prompt": "Learn to juggle three balls, or three rolled-up socks.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "dexterity",
+      "performance"
+    ],
+    "restrictions": [
+      "Aim for ten catches"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-015",
+    "category": "skill",
+    "title": "Draw a face",
+    "prompt": "Learn the basic proportions of a head and draw three faces.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "No tracing"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-016",
+    "category": "skill",
+    "title": "One-point perspective",
+    "prompt": "Draw the room you are in using one-point perspective.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "Ruler allowed for the guide lines only"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-017",
+    "category": "skill",
+    "title": "Beatbox basics",
+    "prompt": "Learn the kick, hi-hat and snare sounds and hold a steady beat for one minute.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "music",
+      "performance"
+    ],
+    "restrictions": [
+      "Use a metronome"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-018",
+    "category": "skill",
+    "title": "Read rhythm",
+    "prompt": "Learn note values and clap a written rhythm you have never seen.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "music"
+    ],
+    "restrictions": [
+      "No listening to a recording first"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-019",
+    "category": "skill",
+    "title": "First chords",
+    "prompt": "Learn three chords on any instrument you can borrow, or a free online keyboard, and play a progression.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "music"
+    ],
+    "restrictions": [
+      "Change chords without stopping"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-020",
+    "category": "skill",
+    "title": "Speedcube first layer",
+    "prompt": "Solve the first layer of a 3x3 puzzle cube.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "puzzle",
+      "dexterity"
+    ],
+    "restrictions": [
+      "No algorithm sheet on the final attempt"
+    ],
+    "estimatedCostUSD": 8
+  },
+  {
+    "id": "skill-021",
+    "category": "skill",
+    "title": "Sudoku technique",
+    "prompt": "Learn the \"X-Wing\" technique, then find a sudoku that needs it and apply it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "puzzle"
+    ],
+    "restrictions": [
+      "No solver tools"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-022",
+    "category": "skill",
+    "title": "Script sampler",
+    "prompt": "Learn to read ten characters of an unfamiliar writing system and write each from memory.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "language"
+    ],
+    "restrictions": [
+      "Learn the sounds too"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-023",
+    "category": "skill",
+    "title": "Count to one hundred",
+    "prompt": "Learn to count to 100 in a language you do not speak, then say ten random numbers.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "language"
+    ],
+    "restrictions": [
+      "Work out the pattern rather than memorising all 100"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-024",
+    "category": "skill",
+    "title": "Day of the week",
+    "prompt": "Learn a method to name the weekday of any date this century.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "memory",
+      "puzzle"
+    ],
+    "restrictions": [
+      "Check five dates against a calendar only afterwards"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-025",
+    "category": "skill",
+    "title": "Basic bread",
+    "prompt": "Make a simple yeast bread from flour, water, salt and yeast.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "cooking",
+      "practical"
+    ],
+    "restrictions": [
+      "Knead by hand"
+    ],
+    "estimatedCostUSD": 6
+  },
+  {
+    "id": "skill-026",
+    "category": "skill",
+    "title": "Knife skills",
+    "prompt": "Learn a safe claw grip and dice an onion and a carrot evenly.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "cooking",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Go slowly",
+      "Keep fingertips curled back"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-027",
+    "category": "skill",
+    "title": "Fresh pasta",
+    "prompt": "Make fresh pasta by hand and cut it into ribbons.",
+    "difficulty": "medium",
+    "estimatedMinutes": 120,
+    "tags": [
+      "cooking"
+    ],
+    "restrictions": [
+      "No pasta machine"
+    ],
+    "estimatedCostUSD": 6
+  },
+  {
+    "id": "skill-028",
+    "category": "skill",
+    "title": "Recovery position and CPR theory",
+    "prompt": "Study current first aid guidance from an official provider and explain the steps aloud.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "practical",
+      "first-aid"
+    ],
+    "restrictions": [
+      "Use an official source",
+      "This is not a certified course"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-029",
+    "category": "skill",
+    "title": "Identify five birds",
+    "prompt": "Learn to recognise five local birds by sight or call, then go and look for them.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "outdoors"
+    ],
+    "restrictions": [
+      "Do not use an identification app outdoors"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-030",
+    "category": "skill",
+    "title": "Night sky",
+    "prompt": "Learn three constellations visible this month and find them.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "outdoors",
+      "memory"
+    ],
+    "restrictions": [
+      "Sketch what you actually see"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-031",
+    "category": "skill",
+    "title": "Value study",
+    "prompt": "Shade a simple object using five distinct tones.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "Pencil only",
+      "No smudging with fingers"
+    ],
+    "estimatedCostUSD": 3
+  },
+  {
+    "id": "skill-032",
+    "category": "skill",
+    "title": "Carve soap",
+    "prompt": "Carve a small animal from a bar of soap with a blunt knife.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "craft",
+      "art"
+    ],
+    "restrictions": [
+      "Sketch it from two sides first"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-033",
+    "category": "skill",
+    "title": "Visible mending",
+    "prompt": "Learn a darning stitch and repair a hole with contrasting thread.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "craft",
+      "practical"
+    ],
+    "restrictions": [
+      "Keep the patch flat"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-034",
+    "category": "skill",
+    "title": "Improv story spine",
+    "prompt": "Practise a story structure aloud and tell three unplanned stories.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "performance"
+    ],
+    "restrictions": [
+      "Record them",
+      "No restarting"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-035",
+    "category": "skill",
+    "title": "Memorise a deck segment",
+    "prompt": "Memorise the order of twenty shuffled playing cards.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "memory"
+    ],
+    "restrictions": [
+      "One study pass of 15 minutes"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-036",
+    "category": "skill",
+    "title": "Play it by ear",
+    "prompt": "Work out a simple melody you know on an instrument or online keyboard without looking it up.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "music"
+    ],
+    "restrictions": [
+      "No sheet music or tutorials"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-037",
+    "category": "skill",
+    "title": "Gesture drawing marathon",
+    "prompt": "Make thirty gesture drawings of objects or poses, two minutes each.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "No erasing"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-038",
+    "category": "skill",
+    "title": "Two-minute talk",
+    "prompt": "Prepare and record a talk on a topic picked at random, then record a better second take.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "performance",
+      "language"
+    ],
+    "restrictions": [
+      "No script, five keywords at most"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-039",
+    "category": "skill",
+    "title": "Cross-stitch motif",
+    "prompt": "Design a small motif on grid paper and stitch it.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "craft"
+    ],
+    "restrictions": [
+      "Your own design"
+    ],
+    "estimatedCostUSD": 10
+  },
+  {
+    "id": "skill-040",
+    "category": "skill",
+    "title": "Conversation in a new language",
+    "prompt": "Learn fifteen phrases and hold an imagined two-sided conversation from memory.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "language"
+    ],
+    "restrictions": [
+      "No translation tool during the recording"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-041",
+    "category": "skill",
+    "title": "Tie a tie",
+    "prompt": "Learn a knot for a necktie or scarf and tie it cleanly without a mirror.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "practical",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Three clean attempts in a row"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-042",
+    "category": "skill",
+    "title": "Whistle a tune",
+    "prompt": "Learn to whistle, or improve, until you can whistle an eight-note phrase in tune.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "music"
+    ],
+    "restrictions": [
+      "Record the final attempt"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-043",
+    "category": "skill",
+    "title": "Greek alphabet",
+    "prompt": "Learn the Greek letters in order with their names.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "language",
+      "memory"
+    ],
+    "restrictions": [
+      "Write them all from memory"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-044",
+    "category": "skill",
+    "title": "Fold a shirt board-flat",
+    "prompt": "Learn a quick folding method and fold five shirts identically.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "practical"
+    ],
+    "restrictions": [
+      "Time the fifth one"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-045",
+    "category": "skill",
+    "title": "Knuckle roll",
+    "prompt": "Learn to roll a coin across your knuckles.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "dexterity",
+      "performance"
+    ],
+    "restrictions": [
+      "Practise over a table"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-046",
+    "category": "skill",
+    "title": "Origami box",
+    "prompt": "Fold a lidded box from two sheets of paper.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "craft",
+      "dexterity"
+    ],
+    "restrictions": [
+      "No glue"
+    ],
+    "estimatedCostUSD": 2
+  },
+  {
+    "id": "skill-047",
+    "category": "skill",
+    "title": "Friendship bracelet",
+    "prompt": "Learn a basic knotted bracelet pattern and finish one.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "craft"
+    ],
+    "restrictions": [
+      "Choose two or more colours"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-048",
+    "category": "skill",
+    "title": "Sketch a tree",
+    "prompt": "Sit outside and draw one real tree, focusing on its structure before its leaves.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "art",
+      "outdoors"
+    ],
+    "restrictions": [
+      "No photographs"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-049",
+    "category": "skill",
+    "title": "Weather from the sky",
+    "prompt": "Learn the main cloud types and note what you observe over a few checks.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "outdoors",
+      "memory"
+    ],
+    "restrictions": [
+      "Predict before reading a forecast"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-050",
+    "category": "skill",
+    "title": "Perfect boiled egg",
+    "prompt": "Test timings to make an egg exactly how you like it and record the method.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "cooking"
+    ],
+    "restrictions": [
+      "Change one variable at a time"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-051",
+    "category": "skill",
+    "title": "Clock solitaire and odds",
+    "prompt": "Learn a new solitaire game and work out why some deals cannot be won.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "puzzle",
+      "memory"
+    ],
+    "restrictions": [
+      "No app"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-052",
+    "category": "skill",
+    "title": "Braille reading by sight",
+    "prompt": "Learn the braille letters and decode a short message written in dots.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "language",
+      "memory"
+    ],
+    "restrictions": [
+      "Key allowed only for checking"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-053",
+    "category": "skill",
+    "title": "Box breathing and posture",
+    "prompt": "Learn a calm breathing pattern and use it before reading a paragraph aloud.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "practical"
+    ],
+    "restrictions": [
+      "Stop if you feel dizzy"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-054",
+    "category": "skill",
+    "title": "Logic grid",
+    "prompt": "Learn the grid method and solve a logic puzzle, then write a tiny one of your own.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "puzzle"
+    ],
+    "restrictions": [
+      "A friend or you must be able to solve it"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-055",
+    "category": "skill",
+    "title": "Vinaigrette by ratio",
+    "prompt": "Learn a basic oil and acid ratio and make two different dressings.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "cooking"
+    ],
+    "restrictions": [
+      "Taste and adjust before writing it down"
+    ],
+    "estimatedCostUSD": 8
+  },
+  {
+    "id": "skill-056",
+    "category": "skill",
+    "title": "Stir-fry timing",
+    "prompt": "Prepare and cook a vegetable stir-fry, adding ingredients in the order they need.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "cooking",
+      "practical"
+    ],
+    "restrictions": [
+      "Everything chopped before the heat goes on"
+    ],
+    "estimatedCostUSD": 10
+  },
+  {
+    "id": "skill-057",
+    "category": "skill",
+    "title": "Wire-free phone stand",
+    "prompt": "Design and build a phone stand from cardboard.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "craft",
+      "practical"
+    ],
+    "restrictions": [
+      "No glue or tape"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-058",
+    "category": "skill",
+    "title": "Negative space",
+    "prompt": "Draw a chair by drawing only the shapes around it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "Do not outline the chair first"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-059",
+    "category": "skill",
+    "title": "Two-point perspective",
+    "prompt": "Draw a street corner or a box stack in two-point perspective.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "art"
+    ],
+    "restrictions": [
+      "Ruler for guide lines only"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-060",
+    "category": "skill",
+    "title": "Harmonise a tune",
+    "prompt": "Add a second line by ear to a simple song.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "music"
+    ],
+    "restrictions": [
+      "Record both parts"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-061",
+    "category": "skill",
+    "title": "Body percussion loop",
+    "prompt": "Build a four-bar rhythm with claps, taps and stomps and keep it steady.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "music",
+      "performance"
+    ],
+    "restrictions": [
+      "Use a metronome"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-062",
+    "category": "skill",
+    "title": "Poetry by heart",
+    "prompt": "Memorise a public domain poem of at least twelve lines and recite it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "memory",
+      "performance"
+    ],
+    "restrictions": [
+      "No prompts in the final recitation"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-063",
+    "category": "skill",
+    "title": "Tell a folk tale",
+    "prompt": "Learn the outline of a folk tale and tell it aloud in your own words.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "performance",
+      "memory"
+    ],
+    "restrictions": [
+      "No reading",
+      "Under five minutes"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-064",
+    "category": "skill",
+    "title": "Order food politely",
+    "prompt": "In a language you are learning, practise ordering, asking a price and dealing with one surprise.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "language"
+    ],
+    "restrictions": [
+      "Practise both sides"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-065",
+    "category": "skill",
+    "title": "Sharpen pencils by hand",
+    "prompt": "Learn to sharpen a pencil with a small blade and compare the lines it makes.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "craft",
+      "practical"
+    ],
+    "restrictions": [
+      "Cut away from your body"
+    ],
+    "estimatedCostUSD": 5
+  },
+  {
+    "id": "skill-066",
+    "category": "skill",
+    "title": "Plan a budget meal week",
+    "prompt": "Plan five dinners that share ingredients and price them.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "practical",
+      "cooking"
+    ],
+    "restrictions": [
+      "Use real local prices",
+      "No food bought is left unused"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-067",
+    "category": "skill",
+    "title": "Basic bike check",
+    "prompt": "Learn a pre-ride safety check and carry it out on a bicycle.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "practical",
+      "outdoors"
+    ],
+    "restrictions": [
+      "Do not ride if something fails"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-068",
+    "category": "skill",
+    "title": "Invent a cipher",
+    "prompt": "Learn how a Vigenere cipher works, encrypt a message and break a simpler cipher by frequency.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "puzzle",
+      "language"
+    ],
+    "restrictions": [
+      "By hand"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-069",
+    "category": "skill",
+    "title": "Speed memorise names",
+    "prompt": "Learn a method for names and faces using twenty invented pairs you draw yourself.",
+    "difficulty": "hard",
+    "estimatedMinutes": 30,
+    "tags": [
+      "memory"
+    ],
+    "restrictions": [
+      "Test after 30 minutes"
+    ],
+    "estimatedCostUSD": 0
+  },
+  {
+    "id": "skill-070",
+    "category": "skill",
+    "title": "Learn a short dance",
+    "prompt": "Learn a one-minute routine from a tutorial and perform it without it.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "performance",
+      "dexterity"
+    ],
+    "restrictions": [
+      "Clear the floor first",
+      "Record the final run"
+    ],
+    "estimatedCostUSD": 0
   }
 ]

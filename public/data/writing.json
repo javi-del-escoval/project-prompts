@@ -44,5 +44,1022 @@
       "No straw men",
       "End without rebutting it"
     ]
+  },
+  {
+    "id": "writing-004",
+    "category": "writing",
+    "title": "Lost property",
+    "prompt": "Describe a person using only the contents of the bag they left on a bus.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "Never describe the person's body",
+      "No more than 200 words"
+    ]
+  },
+  {
+    "id": "writing-005",
+    "category": "writing",
+    "title": "Six ways to say no",
+    "prompt": "Write six short replies declining the same invitation, each revealing a different relationship.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "dialogue"
+    ],
+    "restrictions": [
+      "Never use the word \"no\""
+    ]
+  },
+  {
+    "id": "writing-006",
+    "category": "writing",
+    "title": "The view from here",
+    "prompt": "Describe what you can see from where you are sitting, as if reporting it to someone who has never been on Earth.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "description"
+    ],
+    "restrictions": [
+      "No brand names",
+      "No similes"
+    ]
+  },
+  {
+    "id": "writing-007",
+    "category": "writing",
+    "title": "Unsent reply",
+    "prompt": "Write the reply you wish you had sent to a message you handled badly.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "letter"
+    ],
+    "restrictions": [
+      "No more than 150 words",
+      "No excuses"
+    ]
+  },
+  {
+    "id": "writing-008",
+    "category": "writing",
+    "title": "Recipe for a mood",
+    "prompt": "Write a recipe for a particular kind of afternoon, with ingredients and method.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "poetry"
+    ],
+    "restrictions": [
+      "Include one impossible ingredient"
+    ]
+  },
+  {
+    "id": "writing-009",
+    "category": "writing",
+    "title": "Fifty-word story",
+    "prompt": "Tell a complete story in exactly fifty words.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "Exactly 50 words",
+      "At least two characters"
+    ]
+  },
+  {
+    "id": "writing-010",
+    "category": "writing",
+    "title": "A word you overuse",
+    "prompt": "Pick a word you say too often and work out what you are using it to avoid saying.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "essay"
+    ],
+    "restrictions": [
+      "Do not use the word after the first line"
+    ]
+  },
+  {
+    "id": "writing-011",
+    "category": "writing",
+    "title": "Caption the museum",
+    "prompt": "Write museum labels for five ordinary objects on your desk, as found by archaeologists in the year 3000.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "description",
+      "humour"
+    ],
+    "restrictions": [
+      "Each label under 60 words"
+    ]
+  },
+  {
+    "id": "writing-012",
+    "category": "writing",
+    "title": "Directions home",
+    "prompt": "Give walking directions through a place you know well so a stranger could follow them without a map.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "nonfiction",
+      "clarity"
+    ],
+    "restrictions": [
+      "No street names",
+      "Use landmarks only"
+    ]
+  },
+  {
+    "id": "writing-013",
+    "category": "writing",
+    "title": "Two neighbours",
+    "prompt": "Two neighbours argue about a fence while really arguing about something else.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "dialogue",
+      "fiction"
+    ],
+    "restrictions": [
+      "Dialogue only",
+      "Never name the real subject"
+    ]
+  },
+  {
+    "id": "writing-014",
+    "category": "writing",
+    "title": "The thing you fixed",
+    "prompt": "Write about a time you repaired something, and what you learned that had nothing to do with the object.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "memoir"
+    ],
+    "restrictions": [
+      "No concluding moral"
+    ]
+  },
+  {
+    "id": "writing-015",
+    "category": "writing",
+    "title": "Minutes of the meeting",
+    "prompt": "Record the official minutes of a meeting held by the appliances in your kitchen.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "humour"
+    ],
+    "restrictions": [
+      "Formal register throughout",
+      "At least one motion and one vote"
+    ]
+  },
+  {
+    "id": "writing-016",
+    "category": "writing",
+    "title": "One-syllable science",
+    "prompt": "Explain how rain forms using only words of one syllable.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "clarity",
+      "nonfiction"
+    ],
+    "restrictions": [
+      "One-syllable words only"
+    ]
+  },
+  {
+    "id": "writing-017",
+    "category": "writing",
+    "title": "Same scene, twice",
+    "prompt": "Write a breakfast scene twice: once when the narrator is happy and once when they are grieving.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "Keep the events identical",
+      "Never name either emotion"
+    ]
+  },
+  {
+    "id": "writing-018",
+    "category": "writing",
+    "title": "The last page first",
+    "prompt": "Write the final page of a novel that does not exist, so a reader can guess what happened.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "No flashbacks",
+      "No character summarises the plot"
+    ]
+  },
+  {
+    "id": "writing-019",
+    "category": "writing",
+    "title": "Review of a season",
+    "prompt": "Review the current season as if it were a restaurant.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "description",
+      "humour"
+    ],
+    "restrictions": [
+      "Give one specific complaint and one specific praise"
+    ]
+  },
+  {
+    "id": "writing-020",
+    "category": "writing",
+    "title": "Syllable ladder",
+    "prompt": "Write a poem whose first line has one syllable, the second two, and so on up to ten.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "poetry"
+    ],
+    "restrictions": [
+      "No rhymes"
+    ]
+  },
+  {
+    "id": "writing-021",
+    "category": "writing",
+    "title": "Cover letter for a villain",
+    "prompt": "A classic kind of villain applies for an ordinary office job. Write their cover letter.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "humour",
+      "letter"
+    ],
+    "restrictions": [
+      "Invent your own villain",
+      "Stay sincere"
+    ]
+  },
+  {
+    "id": "writing-022",
+    "category": "writing",
+    "title": "Teach it back",
+    "prompt": "Explain something you studied last semester to a curious twelve-year-old.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "nonfiction",
+      "clarity"
+    ],
+    "restrictions": [
+      "No jargon without a plain definition",
+      "Include one worked example"
+    ]
+  },
+  {
+    "id": "writing-023",
+    "category": "writing",
+    "title": "Changed my mind",
+    "prompt": "Trace how you stopped believing something, including what you found convincing before.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "essay",
+      "memoir"
+    ],
+    "restrictions": [
+      "Be fair to your earlier self"
+    ]
+  },
+  {
+    "id": "writing-024",
+    "category": "writing",
+    "title": "The witness statements",
+    "prompt": "Three people describe the same small accident. Let the reader work out what really happened.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction",
+      "dialogue"
+    ],
+    "restrictions": [
+      "No narrator",
+      "Each witness gets one detail wrong"
+    ]
+  },
+  {
+    "id": "writing-025",
+    "category": "writing",
+    "title": "A place that is gone",
+    "prompt": "Rebuild on the page a room or place you can no longer visit.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "memoir",
+      "description"
+    ],
+    "restrictions": [
+      "Use at least four senses"
+    ]
+  },
+  {
+    "id": "writing-026",
+    "category": "writing",
+    "title": "Proposal to the council",
+    "prompt": "Propose one realistic change to your town and persuade a sceptical reader.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "argument",
+      "nonfiction"
+    ],
+    "restrictions": [
+      "Name the main cost",
+      "Answer the best objection"
+    ]
+  },
+  {
+    "id": "writing-027",
+    "category": "writing",
+    "title": "Letters across twenty years",
+    "prompt": "Exchange four letters between two friends, spread across twenty years.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "letter",
+      "fiction"
+    ],
+    "restrictions": [
+      "The dates must matter",
+      "No recap of earlier letters"
+    ]
+  },
+  {
+    "id": "writing-028",
+    "category": "writing",
+    "title": "Remove the letter e",
+    "prompt": "Describe your morning without using the letter e.",
+    "difficulty": "hard",
+    "estimatedMinutes": 30,
+    "tags": [
+      "constraint"
+    ],
+    "restrictions": [
+      "No letter e anywhere",
+      "At least 120 words"
+    ]
+  },
+  {
+    "id": "writing-029",
+    "category": "writing",
+    "title": "Reverse chronology",
+    "prompt": "Tell a story of a friendship ending, scene by scene, from the last moment to the first.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "At least four scenes"
+    ]
+  },
+  {
+    "id": "writing-030",
+    "category": "writing",
+    "title": "Sestina attempt",
+    "prompt": "Write a sestina about something mundane. Look up the form first.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "poetry",
+      "constraint"
+    ],
+    "restrictions": [
+      "Follow the end-word pattern exactly"
+    ]
+  },
+  {
+    "id": "writing-031",
+    "category": "writing",
+    "title": "No adjectives",
+    "prompt": "Describe a crowded market so vividly that nobody notices anything is missing.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "constraint",
+      "description"
+    ],
+    "restrictions": [
+      "No adjectives"
+    ]
+  },
+  {
+    "id": "writing-032",
+    "category": "writing",
+    "title": "Unreliable manual",
+    "prompt": "Write an instruction manual whose author is slowly revealed to be in trouble.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction",
+      "humour"
+    ],
+    "restrictions": [
+      "Never break the manual format"
+    ]
+  },
+  {
+    "id": "writing-033",
+    "category": "writing",
+    "title": "The empty chair",
+    "prompt": "Four people at a dinner avoid mentioning the person who should be there.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "dialogue",
+      "fiction"
+    ],
+    "restrictions": [
+      "Never mention the absent person's name",
+      "No internal thoughts"
+    ]
+  },
+  {
+    "id": "writing-034",
+    "category": "writing",
+    "title": "Edit yourself by half",
+    "prompt": "Write 400 words on how you spend your time, then cut it to 200 without losing an idea.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "nonfiction",
+      "clarity"
+    ],
+    "restrictions": [
+      "Keep both versions"
+    ]
+  },
+  {
+    "id": "writing-035",
+    "category": "writing",
+    "title": "Short story, start to finish",
+    "prompt": "Write and revise a complete story about someone returning a borrowed object years late.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "800 to 1500 words",
+      "One full revision pass"
+    ]
+  },
+  {
+    "id": "writing-036",
+    "category": "writing",
+    "title": "The long essay",
+    "prompt": "Argue whether convenience has made some part of your life worse. Draft, then revise.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "essay",
+      "argument"
+    ],
+    "restrictions": [
+      "Use one concrete example per claim",
+      "Concede one point"
+    ]
+  },
+  {
+    "id": "writing-037",
+    "category": "writing",
+    "title": "One-act play",
+    "prompt": "Write a one-act play set in a stalled lift.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "dialogue",
+      "fiction"
+    ],
+    "restrictions": [
+      "Two or three characters",
+      "One continuous scene"
+    ]
+  },
+  {
+    "id": "writing-038",
+    "category": "writing",
+    "title": "A profile without an interview",
+    "prompt": "Profile a local place by observing it for half an hour, then writing it up.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "nonfiction",
+      "description"
+    ],
+    "restrictions": [
+      "Report only what you saw or heard",
+      "Do not identify private individuals"
+    ]
+  },
+  {
+    "id": "writing-039",
+    "category": "writing",
+    "title": "Myth for something modern",
+    "prompt": "Invent a myth explaining why phone batteries die.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "Use the voice of a storyteller",
+      "No technical words"
+    ]
+  },
+  {
+    "id": "writing-040",
+    "category": "writing",
+    "title": "Haiku walk",
+    "prompt": "Take a short walk and write five haiku about what you notice.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "poetry"
+    ],
+    "restrictions": [
+      "No metaphors"
+    ]
+  },
+  {
+    "id": "writing-041",
+    "category": "writing",
+    "title": "The night shift",
+    "prompt": "Describe a familiar shop at 3 a.m. through the eyes of the only person working there.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "fiction",
+      "description"
+    ],
+    "restrictions": [
+      "No more than 200 words",
+      "No dialogue"
+    ]
+  },
+  {
+    "id": "writing-042",
+    "category": "writing",
+    "title": "Rules of the house",
+    "prompt": "Write the house rules pinned up in a flat where something very strange once happened.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "humour",
+      "fiction"
+    ],
+    "restrictions": [
+      "Exactly eight rules"
+    ]
+  },
+  {
+    "id": "writing-043",
+    "category": "writing",
+    "title": "Text thread",
+    "prompt": "Two friends arrange to meet and fail, told entirely in text messages.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "dialogue"
+    ],
+    "restrictions": [
+      "No narration",
+      "No more than 20 messages"
+    ]
+  },
+  {
+    "id": "writing-044",
+    "category": "writing",
+    "title": "Thank-you note",
+    "prompt": "Write a thank-you note to someone who never knew they helped you.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "letter",
+      "memoir"
+    ],
+    "restrictions": [
+      "No more than 150 words"
+    ]
+  },
+  {
+    "id": "writing-045",
+    "category": "writing",
+    "title": "Explain your job to a dog",
+    "prompt": "Explain what you study or do for work to a very patient dog.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "humour",
+      "clarity"
+    ],
+    "restrictions": [
+      "Words of two syllables or fewer"
+    ]
+  },
+  {
+    "id": "writing-046",
+    "category": "writing",
+    "title": "One object, one year",
+    "prompt": "Write a short poem about one object as it looks in each of the four seasons.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "poetry",
+      "description"
+    ],
+    "restrictions": [
+      "Four stanzas of three lines"
+    ]
+  },
+  {
+    "id": "writing-047",
+    "category": "writing",
+    "title": "Elevator pitch for a chore",
+    "prompt": "Sell washing the dishes as the most exciting activity of the decade.",
+    "difficulty": "easy",
+    "estimatedMinutes": 15,
+    "tags": [
+      "argument",
+      "humour"
+    ],
+    "restrictions": [
+      "No more than 120 words",
+      "No exclamation marks"
+    ]
+  },
+  {
+    "id": "writing-048",
+    "category": "writing",
+    "title": "Overheard",
+    "prompt": "Start from an invented overheard sentence and write the conversation around it.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "dialogue",
+      "fiction"
+    ],
+    "restrictions": [
+      "The sentence appears exactly once, near the end"
+    ]
+  },
+  {
+    "id": "writing-049",
+    "category": "writing",
+    "title": "How I get stuck",
+    "prompt": "Describe what happens between deciding to start a task and actually starting it.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "essay",
+      "memoir"
+    ],
+    "restrictions": [
+      "Present tense only"
+    ]
+  },
+  {
+    "id": "writing-050",
+    "category": "writing",
+    "title": "Field guide entry",
+    "prompt": "Write a field guide entry for a type of commuter.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "nonfiction",
+      "humour"
+    ],
+    "restrictions": [
+      "Include habitat, call and diet",
+      "Be kind"
+    ]
+  },
+  {
+    "id": "writing-051",
+    "category": "writing",
+    "title": "A route in sound",
+    "prompt": "Describe a journey you know well using only what can be heard.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "description"
+    ],
+    "restrictions": [
+      "No sight words such as see or look"
+    ]
+  },
+  {
+    "id": "writing-052",
+    "category": "writing",
+    "title": "The first day",
+    "prompt": "Write about the first day of something that later became ordinary.",
+    "difficulty": "easy",
+    "estimatedMinutes": 30,
+    "tags": [
+      "memoir"
+    ],
+    "restrictions": [
+      "Only details you could have noticed that day"
+    ]
+  },
+  {
+    "id": "writing-053",
+    "category": "writing",
+    "title": "Plain-language rewrite",
+    "prompt": "Find a confusing notice or set of terms and rewrite it so anyone can follow it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "clarity",
+      "nonfiction"
+    ],
+    "restrictions": [
+      "Half the original length or less",
+      "Lose no obligation"
+    ]
+  },
+  {
+    "id": "writing-054",
+    "category": "writing",
+    "title": "Ending first",
+    "prompt": "Write a story whose first sentence is also its last, meaning something different the second time.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "fiction",
+      "constraint"
+    ],
+    "restrictions": [
+      "No more than 300 words"
+    ]
+  },
+  {
+    "id": "writing-055",
+    "category": "writing",
+    "title": "Two reviews",
+    "prompt": "Review the same park bench as someone who loves it and someone who cannot stand it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "description",
+      "argument"
+    ],
+    "restrictions": [
+      "Both must use the same three facts"
+    ]
+  },
+  {
+    "id": "writing-056",
+    "category": "writing",
+    "title": "Dear future student",
+    "prompt": "Write to someone starting your course, about what you wish you had been told.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "letter",
+      "essay"
+    ],
+    "restrictions": [
+      "No generic advice",
+      "One specific story"
+    ]
+  },
+  {
+    "id": "writing-057",
+    "category": "writing",
+    "title": "The lie",
+    "prompt": "A character tells one small lie and spends a scene protecting it.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "fiction",
+      "dialogue"
+    ],
+    "restrictions": [
+      "Never state that it is a lie"
+    ]
+  },
+  {
+    "id": "writing-058",
+    "category": "writing",
+    "title": "Acrostic with a spine",
+    "prompt": "Write an acrostic poem whose first letters spell a sentence of at least five words.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "poetry",
+      "constraint"
+    ],
+    "restrictions": [
+      "The poem must make sense without the trick"
+    ]
+  },
+  {
+    "id": "writing-059",
+    "category": "writing",
+    "title": "Steelman a chore rule",
+    "prompt": "Defend a household rule you dislike as well as its author could.",
+    "difficulty": "medium",
+    "estimatedMinutes": 30,
+    "tags": [
+      "argument"
+    ],
+    "restrictions": [
+      "No sarcasm"
+    ]
+  },
+  {
+    "id": "writing-060",
+    "category": "writing",
+    "title": "The committee",
+    "prompt": "A committee must name a newly discovered colour. Write the meeting.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction",
+      "humour"
+    ],
+    "restrictions": [
+      "At least four distinct voices",
+      "A decision is reached"
+    ]
+  },
+  {
+    "id": "writing-061",
+    "category": "writing",
+    "title": "What a number hides",
+    "prompt": "Take a statistic you have seen quoted and write about what it does and does not tell us.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "essay",
+      "nonfiction"
+    ],
+    "restrictions": [
+      "Trace it to its source first"
+    ]
+  },
+  {
+    "id": "writing-062",
+    "category": "writing",
+    "title": "Portrait through work",
+    "prompt": "Portray a relative or friend only through how they do one task.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "description",
+      "memoir"
+    ],
+    "restrictions": [
+      "No physical description",
+      "No summary adjectives"
+    ]
+  },
+  {
+    "id": "writing-063",
+    "category": "writing",
+    "title": "Second-person journey",
+    "prompt": "Tell a story of an ordinary bus ride in the second person, in which something is at stake.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "fiction",
+      "constraint"
+    ],
+    "restrictions": [
+      "Present tense",
+      "No flashbacks"
+    ]
+  },
+  {
+    "id": "writing-064",
+    "category": "writing",
+    "title": "Tutorial with a reader",
+    "prompt": "Write a beginner tutorial for something you can do well, then have someone follow it and revise.",
+    "difficulty": "medium",
+    "estimatedMinutes": 60,
+    "tags": [
+      "nonfiction",
+      "clarity"
+    ],
+    "restrictions": [
+      "Numbered steps",
+      "One revision based on real confusion"
+    ]
+  },
+  {
+    "id": "writing-065",
+    "category": "writing",
+    "title": "Radio drama",
+    "prompt": "Write a scene for radio where listeners understand a physical danger only from sound and speech.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "dialogue",
+      "fiction"
+    ],
+    "restrictions": [
+      "Sound cues and dialogue only"
+    ]
+  },
+  {
+    "id": "writing-066",
+    "category": "writing",
+    "title": "Villanelle",
+    "prompt": "Write a villanelle about a habit. Look up the form first.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "poetry",
+      "constraint"
+    ],
+    "restrictions": [
+      "Keep both refrains intact"
+    ]
+  },
+  {
+    "id": "writing-067",
+    "category": "writing",
+    "title": "Monosyllable story",
+    "prompt": "Tell a tense story in words of one syllable.",
+    "difficulty": "hard",
+    "estimatedMinutes": 60,
+    "tags": [
+      "constraint",
+      "fiction"
+    ],
+    "restrictions": [
+      "At least 200 words",
+      "One-syllable words only"
+    ]
+  },
+  {
+    "id": "writing-068",
+    "category": "writing",
+    "title": "The fair fight",
+    "prompt": "Write a dialogue between two informed people who disagree on a question you care about.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "essay",
+      "argument"
+    ],
+    "restrictions": [
+      "Neither side wins",
+      "Each changes one thing they believe"
+    ]
+  },
+  {
+    "id": "writing-069",
+    "category": "writing",
+    "title": "Nested story",
+    "prompt": "Write a story containing a story, where the inner one changes how we read the outer one.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "fiction"
+    ],
+    "restrictions": [
+      "No more than 1500 words"
+    ]
+  },
+  {
+    "id": "writing-070",
+    "category": "writing",
+    "title": "Oral history of a small event",
+    "prompt": "Ask two people about the same memory, with consent, and assemble their accounts.",
+    "difficulty": "hard",
+    "estimatedMinutes": 120,
+    "tags": [
+      "nonfiction",
+      "dialogue"
+    ],
+    "restrictions": [
+      "Quote accurately",
+      "Change names"
+    ]
   }
 ]

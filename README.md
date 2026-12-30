@@ -2,6 +2,11 @@
 
 Draw a writing, skill learning or coding prompt. Static site: no build step, no runtime dependencies.
 
+## Features
+- Filters: time available, difficulty, and tags (any selected tag matches).
+- Copy: puts the whole card on the clipboard as Markdown. Needs `localhost` or HTTPS.
+- Dark mode: follows your device until you use the toggle.
+
 ## Run locally
 
 ### WAMP
@@ -44,6 +49,12 @@ Save the `.patch` file in this folder, commit any changes of your own, then:
 3. Import the repository.
 4. Set the project name to `prompt-drawer` (same as `name` in `wrangler.jsonc`). Leave the build command empty and the deploy command as `npx wrangler deploy`.
 5. Deploy. The site is served from your `workers.dev` address. Each push to the main branch redeploys it.
+
+### Check the deployment
+1. Choose each category and draw a prompt.
+2. Press Copy and paste the result somewhere.
+3. In the browser's developer tools (F12), open **Network**, reload, select the first request and confirm the response has a `content-security-policy` header.
+4. Run **Lighthouse** (mobile) from the developer tools. Target: performance and accessibility 90 or higher.
 
 ## Edit prompts
 Prompts are in `public/data/`.
