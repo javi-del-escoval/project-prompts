@@ -57,6 +57,7 @@ export function promptDetails(prompt, categoryLabel) {
   if (prompt.estimatedCostUSD !== undefined) {
     details.push(prompt.estimatedCostUSD === 0 ? "Free" : `About $${prompt.estimatedCostUSD} USD`);
   }
+  if (prompt.generated) details.push("AI generated");
   return details;
 }
 

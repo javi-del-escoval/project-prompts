@@ -29,7 +29,7 @@ for (const { category, file, prompts } of data) {
       assert.ok(["easy", "medium", "hard"].includes(p.difficulty), `${where}: difficulty`);
 
       const minutes = p.estimatedMinutes;
-      assert.ok(Number.isInteger(minutes) && minutes >= 1 && minutes <= 120, `${where}: estimatedMinutes`);
+      assert.ok(Number.isInteger(minutes) && minutes >= 1 && minutes <= 240, `${where}: estimatedMinutes`);
 
       if (p.tags !== undefined) assert.ok(isTextList(p.tags), `${where}: tags`);
       if (p.restrictions !== undefined) {

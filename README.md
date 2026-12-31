@@ -1,12 +1,14 @@
 # Prompt Drawer
 
-Draw a writing, skill learning or coding prompt. Static site: no build step, no runtime dependencies.
+Draw a writing, skill learning or coding prompt. Static files plus one small Worker for AI generation. No build step, no runtime dependencies.
 
 ## Features
 - Filters: time available, difficulty, and tags (any selected tag matches).
+- Longer projects: coding prompts over an hour are tagged `long`. Select that tag under Filters to draw only those.
 - Mark as done: done prompts are left out of draws until you unmark them or tick **Include done prompts** under Filters. Stored in this browser only.
 - Copy: puts the whole card on the clipboard as Markdown. Needs `localhost` or HTTPS.
 - Dark mode: follows your device until you use the toggle.
+- Generate with AI: a new prompt from Llama 3.3 70B on Cloudflare Workers AI, using your filters.
 
 ## Run locally
 
@@ -14,12 +16,15 @@ Draw a writing, skill learning or coding prompt. Static site: no build step, no 
 1. Copy this folder to `C:\wamp64\www\prompt-drawer`.
 2. Open `http://localhost/prompt-drawer/public/`.
 
-Use `localhost`, not a custom virtual host. WAMP ignores `_headers`, so it does not apply the Content Security Policy.
+Use `localhost`, not a custom virtual host. WAMP ignores `_headers`, so it does not apply the Content Security Policy. Generate with AI does not work under WAMP.
 
 ### Wrangler (applies `_headers`)
 Requires Node.js 22.19 or later.
 
+    npx wrangler login
     npx wrangler dev
+
+Workers AI has no local version: Generate calls your Cloudflare account and uses its allowance. To work without logging in, run `npx wrangler dev --local` (Generate will fail; everything else works).
 
 Open the address it prints. Opening `index.html` directly from disk does not work.
 
@@ -57,6 +62,15 @@ Save the `.patch` file in this folder, commit any changes of your own, then:
 3. In the browser's developer tools (F12), open **Network**, reload, select the first request and confirm the response has a `content-security-policy` header.
 4. Run **Lighthouse** (mobile) from the developer tools. Target: performance and accessibility 90 or higher.
 
+## AI generation
+- **Cost:** none on the Workers Free plan. It allows 10,000 Neurons a day (reset 00:00 UTC); requests fail after that. On the Workers Paid plan, usage above the allowance is billed.
+- **Capacity:** roughly 150 prompts a day (an estimate).
+- **Rate limit:** 5 per minute, shared by all visitors, counted per Cloudflare location and approximate. Change it in `wrangler.jsonc`.
+- **Public access:** anyone who knows the address can use your allowance. To stop that, remove the `ai` block and redeploy, or protect the site with Cloudflare Access.
+- **Not saved:** generated prompts cannot be marked as done. Copy any you want to keep.
+- **Accuracy:** only the format is checked. Difficulty, time, cost and safety are the model's guesses.
+- **Model:** set in `src/generate.js`. Licence: [Llama 3.3 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/LICENSE).
+
 ## Edit prompts
 Prompts are in `public/data/`.
 
@@ -66,7 +80,7 @@ Prompts are in `public/data/`.
 | `category` | yes | `writing`, `skill` or `coding` |
 | `title`, `prompt` | yes | text |
 | `difficulty` | yes | `easy`, `medium` or `hard` |
-| `estimatedMinutes` | yes | 1 to 120 |
+| `estimatedMinutes` | yes | 1 to 240 |
 | `tags` | no | list of text |
 | `restrictions` | no | up to 3 |
 | `estimatedCostUSD` | skill only | 0 to 10 |

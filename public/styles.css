@@ -5,8 +5,9 @@
   --text: #1c1c1e;
   --muted: #55555c;
   --border: #76767e;
-  --accent: #1f4fbf;
-  --on-accent: #fff;
+  --accent: #0f6b5c;
+  --accent-bg: #e3f2ee;
+  --accent-border: #3f8f80;
 }
 
 :root[data-theme="dark"] {
@@ -15,9 +16,10 @@
   --surface: #1f1f23;
   --text: #ececef;
   --muted: #b4b4bc;
-  --border: #85858f;
-  --accent: #9bbcff;
-  --on-accent: #0b1430;
+  --border: #6b6b75;
+  --accent: #7fae9f;
+  --accent-bg: #1c332c;
+  --accent-border: #4a7a6b;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -54,9 +56,9 @@ button {
 
 button[aria-pressed="true"],
 #draw:enabled {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--accent);
 }
 
 button:disabled { cursor: not-allowed; color: var(--muted); }
@@ -79,7 +81,10 @@ fieldset label { display: inline-flex; align-items: center; gap: 0.25rem; min-he
 
 #actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 0.75rem; }
 
-#draw { width: 100%; margin-top: 0.75rem; }
+.draw-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.draw-actions button { flex: 1 1 10rem; }
+
+footer { margin-top: 2rem; color: var(--muted); font-size: 0.875rem; }
 
 article {
   padding: 1rem;
@@ -96,7 +101,8 @@ article {
 
 /* Windows contrast themes replace backgrounds, which would hide the selected state. */
 @media (forced-colors: active) {
-  button[aria-pressed="true"] {
+  button[aria-pressed="true"],
+  #draw:enabled {
     forced-color-adjust: none;
     border-color: Highlight;
     background: Highlight;

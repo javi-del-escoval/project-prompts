@@ -35,6 +35,8 @@
         <option value="30">Up to 30 min</option>
         <option value="60">Up to 60 min</option>
         <option value="120">Up to 120 min</option>
+        <option value="180">Up to 180 min</option>
+        <option value="240">Up to 240 min</option>
       </select>
       <fieldset>
         <legend>Difficulty</legend>
@@ -49,7 +51,10 @@
       <label class="check"><input type="checkbox" id="include-done"> Include done prompts</label>
     </details>
 
-    <button type="button" id="draw" disabled>Draw prompt</button>
+    <div class="draw-actions">
+      <button type="button" id="draw" disabled>Draw prompt</button>
+      <button type="button" id="generate" disabled>Generate with AI</button>
+    </div>
 
     <p id="status" role="status">Choose a category.</p>
     <button type="button" id="clear-filters" hidden>Clear filters</button>
@@ -72,6 +77,10 @@
       <button type="button" id="done">Mark as done</button>
       <span id="copy-status" role="status"></span>
     </div>
+
+    <footer>
+      <p>AI generation: Built with Llama. Check generated prompts and costs yourself.</p>
+    </footer>
   </main>
 </body>
 </html>

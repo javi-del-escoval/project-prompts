@@ -17,11 +17,13 @@ const CATEGORIES = {
 const $ = (id) => document.getElementById(id);
 const categoryButtons = document.querySelectorAll("[data-category]");
 const drawButton = $("draw");
+const generateButton = $("generate");
 
 const prompts = {}; // loaded prompts by category
 const memory = {}; // fallback when localStorage is unavailable
 let active = null;
 let current = null; // prompt on the card
+let request = 0; // bumped to discard a generation that is no longer wanted
 
 function loadHistory(category) {
   try {
@@ -106,6 +108,8 @@ function showCard(prompt) {
   $("card").hidden = false;
   $("actions").hidden = false;
   $("copy-status").textContent = "";
+  // Generated prompts are never drawn again, so marking them would do nothing.
+  $("done").hidden = Boolean(prompt.generated);
   showDoneButton(prompt);
   current = prompt;
 }
@@ -181,6 +185,8 @@ async function selectCategory(category) {
   for (const button of categoryButtons) {
     button.setAttribute("aria-pressed", String(button.dataset.category === category));
   }
+  request++;
+  generateButton.disabled = true;
   hideCard();
   resetFilters();
   $("filters").hidden = true;
@@ -204,10 +210,13 @@ async function selectCategory(category) {
   showTagOptions(prompts[category]);
   $("filters").hidden = false;
   drawButton.disabled = false;
+  generateButton.disabled = false;
   checkFilters();
 }
 
 function draw() {
+  request++;
+  generateButton.disabled = false;
   const eligible = checkFilters();
   const { prompt, history } = drawPrompt(eligible, loadHistory(active));
   if (!prompt) {
@@ -217,6 +226,33 @@ function draw() {
   saveHistory(active, history);
   showCard(prompt);
   $("status").textContent = eligible.length === 1 ? "Only one prompt matches." : "";
+}
+
+async function generate() {
+  const id = ++request;
+  generateButton.disabled = true;
+  $("status").textContent = "Generating…";
+
+  let card = null;
+  let message = "Generation is unavailable. Use Draw prompt.";
+  try {
+    const response = await fetch("api/generate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ category: active, ...readFilters() }),
+      signal: AbortSignal.timeout(30000),
+    });
+    const body = await response.json();
+    if (response.ok) card = body;
+    else message = `${body.error} You can still use Draw prompt.`;
+  } catch {
+    // Offline, timed out, or a host without the Worker (such as WAMP).
+  }
+
+  if (id !== request) return; // the user drew or changed category meanwhile
+  generateButton.disabled = false;
+  if (card) showCard(card);
+  $("status").textContent = card ? "Generated." : message;
 }
 
 async function copy() {
@@ -236,6 +272,7 @@ for (const button of categoryButtons) {
   button.addEventListener("click", () => selectCategory(button.dataset.category));
 }
 drawButton.addEventListener("click", draw);
+generateButton.addEventListener("click", generate);
 $("filters").addEventListener("change", checkFilters);
 $("clear-filters").addEventListener("click", () => {
   resetFilters();

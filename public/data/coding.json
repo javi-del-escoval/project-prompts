@@ -24,7 +24,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "accessibility"
+      "accessibility",
+      "long"
     ],
     "restrictions": [
       "No UI libraries",
@@ -41,7 +42,8 @@
     "tags": [
       "sql",
       "puzzle",
-      "comfort-zone"
+      "comfort-zone",
+      "long"
     ],
     "restrictions": [
       "Use one recursive query or one query per generation",
@@ -392,7 +394,8 @@
     "difficulty": "medium",
     "estimatedMinutes": 120,
     "tags": [
-      "react"
+      "react",
+      "long"
     ],
     "restrictions": [
       "Keep the scheduling in a pure function",
@@ -408,7 +411,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "game"
+      "game",
+      "long"
     ],
     "restrictions": [
       "No game libraries",
@@ -455,7 +459,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "cli"
+      "cli",
+      "long"
     ],
     "restrictions": [
       "Official documentation only",
@@ -486,7 +491,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "game"
+      "game",
+      "long"
     ],
     "restrictions": [
       "Separate the rules from rendering"
@@ -532,7 +538,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "accessibility"
+      "accessibility",
+      "long"
     ],
     "restrictions": [
       "Follow the ARIA combobox pattern",
@@ -548,7 +555,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "python",
-      "puzzle"
+      "puzzle",
+      "long"
     ],
     "restrictions": [
       "Never use eval",
@@ -564,7 +572,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "python",
-      "cli"
+      "cli",
+      "long"
     ],
     "restrictions": [
       "Work only inside a temporary folder",
@@ -580,7 +589,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "python",
-      "web"
+      "web",
+      "long"
     ],
     "restrictions": [
       "Bind to localhost only",
@@ -596,7 +606,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "cli"
+      "cli",
+      "long"
     ],
     "restrictions": [
       "No unwrap in the final version"
@@ -611,7 +622,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "puzzle"
+      "puzzle",
+      "long"
     ],
     "restrictions": [
       "Comment every instruction"
@@ -835,7 +847,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "accessibility"
+      "accessibility",
+      "long"
     ],
     "restrictions": [
       "No drag-and-drop libraries"
@@ -849,7 +862,8 @@
     "difficulty": "medium",
     "estimatedMinutes": 120,
     "tags": [
-      "react"
+      "react",
+      "long"
     ],
     "restrictions": [
       "No dangerouslySetInnerHTML",
@@ -865,7 +879,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "python",
-      "puzzle"
+      "puzzle",
+      "long"
     ],
     "restrictions": [
       "Include tests",
@@ -895,7 +910,8 @@
     "difficulty": "hard",
     "estimatedMinutes": 120,
     "tags": [
-      "python"
+      "python",
+      "long"
     ],
     "restrictions": [
       "No real network requests",
@@ -911,7 +927,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "react",
-      "puzzle"
+      "puzzle",
+      "long"
     ],
     "restrictions": [
       "Never use eval",
@@ -927,7 +944,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "puzzle"
+      "puzzle",
+      "long"
     ],
     "restrictions": [
       "Write your own recursion for at least three"
@@ -942,7 +960,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "cli"
+      "cli",
+      "long"
     ],
     "restrictions": [
       "Compile with all warnings on",
@@ -1019,7 +1038,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "comfort-zone",
-      "game"
+      "game",
+      "long"
     ],
     "restrictions": [
       "At least one table-driven feature"
@@ -1049,7 +1069,8 @@
     "estimatedMinutes": 120,
     "tags": [
       "web",
-      "react"
+      "react",
+      "long"
     ],
     "restrictions": [
       "Handle storage errors",
@@ -1070,6 +1091,347 @@
     "restrictions": [
       "Do not use http.server",
       "Bind to localhost only"
+    ]
+  },
+  {
+    "id": "coding-071",
+    "category": "coding",
+    "title": "Falling sand simulator",
+    "prompt": "Build a grid where sand, water and stone fall and interact, painted with the mouse or touch.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "game",
+      "web",
+      "long"
+    ],
+    "restrictions": [
+      "No physics libraries",
+      "Add at least one material of your own"
+    ]
+  },
+  {
+    "id": "coding-072",
+    "category": "coding",
+    "title": "Flocking boids",
+    "prompt": "Animate a flock using separation, alignment and cohesion, with sliders for each.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "game",
+      "web",
+      "long"
+    ],
+    "restrictions": [
+      "No libraries",
+      "Stay smooth with 200 boids"
+    ]
+  },
+  {
+    "id": "coding-073",
+    "category": "coding",
+    "title": "Falling blocks puzzle",
+    "prompt": "Build a falling-blocks puzzle with rotation, line clearing and rising speed.",
+    "difficulty": "medium",
+    "estimatedMinutes": 240,
+    "tags": [
+      "react",
+      "game",
+      "long"
+    ],
+    "restrictions": [
+      "No game libraries",
+      "Keep the rules in pure functions with tests"
+    ]
+  },
+  {
+    "id": "coding-074",
+    "category": "coding",
+    "title": "Minesweeper",
+    "prompt": "Build Minesweeper with a safe first click and full keyboard play.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "react",
+      "game",
+      "accessibility",
+      "long"
+    ],
+    "restrictions": [
+      "No UI libraries",
+      "Flags must not rely on colour alone"
+    ]
+  },
+  {
+    "id": "coding-075",
+    "category": "coding",
+    "title": "Static site generator",
+    "prompt": "Turn a folder of text files with a simple markup of your own into linked HTML pages.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "python",
+      "cli",
+      "long"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Escape all HTML"
+    ]
+  },
+  {
+    "id": "coding-076",
+    "category": "coding",
+    "title": "Terminal roguelike",
+    "prompt": "Make a turn-based dungeon with random rooms, one enemy type and a goal.",
+    "difficulty": "medium",
+    "estimatedMinutes": 240,
+    "tags": [
+      "python",
+      "game",
+      "long"
+    ],
+    "restrictions": [
+      "Text characters only",
+      "Accept a random seed"
+    ]
+  },
+  {
+    "id": "coding-077",
+    "category": "coding",
+    "title": "Pathfinding visualiser",
+    "prompt": "Draw walls on a grid and watch breadth-first search and A* find a route.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "react",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "No pathfinding libraries",
+      "Separate the algorithms from the animation"
+    ]
+  },
+  {
+    "id": "coding-078",
+    "category": "coding",
+    "title": "Habit heatmap",
+    "prompt": "Build a calendar heatmap of daily entries with import and export as JSON.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "react",
+      "web",
+      "long"
+    ],
+    "restrictions": [
+      "No chart libraries",
+      "Validate imported files"
+    ]
+  },
+  {
+    "id": "coding-079",
+    "category": "coding",
+    "title": "Drum machine",
+    "prompt": "Build a step sequencer with four synthesised sounds and adjustable tempo.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "web",
+      "comfort-zone",
+      "long"
+    ],
+    "restrictions": [
+      "Web Audio API only",
+      "No audio files"
+    ]
+  },
+  {
+    "id": "coding-080",
+    "category": "coding",
+    "title": "Sorting race",
+    "prompt": "Animate three sorting algorithms side by side on the same data, with step counts.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "react",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "No animation libraries",
+      "Test each sort"
+    ]
+  },
+  {
+    "id": "coding-081",
+    "category": "coding",
+    "title": "Ray tracer",
+    "prompt": "Render spheres, a floor and shadows to an image file.",
+    "difficulty": "hard",
+    "estimatedMinutes": 240,
+    "tags": [
+      "python",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Write PPM output"
+    ]
+  },
+  {
+    "id": "coding-082",
+    "category": "coding",
+    "title": "CHIP-8 emulator",
+    "prompt": "Write an emulator that runs simple CHIP-8 test programs.",
+    "difficulty": "hard",
+    "estimatedMinutes": 240,
+    "tags": [
+      "comfort-zone",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "Work from a written specification",
+      "Test the arithmetic instructions"
+    ]
+  },
+  {
+    "id": "coding-083",
+    "category": "coding",
+    "title": "Tiny spreadsheet engine",
+    "prompt": "Evaluate cells containing numbers, references and sums, recalculating when they change.",
+    "difficulty": "hard",
+    "estimatedMinutes": 180,
+    "tags": [
+      "python",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "Never use eval",
+      "Report circular references"
+    ]
+  },
+  {
+    "id": "coding-084",
+    "category": "coding",
+    "title": "Pixel art editor",
+    "prompt": "Build an editor with a palette, fill tool, undo and image export.",
+    "difficulty": "medium",
+    "estimatedMinutes": 240,
+    "tags": [
+      "react",
+      "web",
+      "long"
+    ],
+    "restrictions": [
+      "No drawing libraries",
+      "Write the fill algorithm yourself"
+    ]
+  },
+  {
+    "id": "coding-085",
+    "category": "coding",
+    "title": "Orbit sandbox",
+    "prompt": "Place bodies and watch them orbit under gravity, with visible trails.",
+    "difficulty": "hard",
+    "estimatedMinutes": 180,
+    "tags": [
+      "web",
+      "game",
+      "long"
+    ],
+    "restrictions": [
+      "No physics libraries",
+      "Use a fixed time step"
+    ]
+  },
+  {
+    "id": "coding-086",
+    "category": "coding",
+    "title": "Key-value store",
+    "prompt": "Build a store that appends changes to a log and recovers after being stopped mid-write.",
+    "difficulty": "hard",
+    "estimatedMinutes": 240,
+    "tags": [
+      "python",
+      "cli",
+      "long"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Test recovery with a damaged file"
+    ]
+  },
+  {
+    "id": "coding-087",
+    "category": "coding",
+    "title": "Markov text toy",
+    "prompt": "Generate new sentences from texts you supply, with an adjustable chain length.",
+    "difficulty": "medium",
+    "estimatedMinutes": 180,
+    "tags": [
+      "python",
+      "cli",
+      "long"
+    ],
+    "restrictions": [
+      "Standard library only",
+      "Use public domain or your own text"
+    ]
+  },
+  {
+    "id": "coding-088",
+    "category": "coding",
+    "title": "Terrain generator",
+    "prompt": "Generate a coloured height map with coastlines from noise you implement yourself.",
+    "difficulty": "hard",
+    "estimatedMinutes": 180,
+    "tags": [
+      "python",
+      "puzzle",
+      "long"
+    ],
+    "restrictions": [
+      "No noise libraries",
+      "The same seed gives the same map"
+    ]
+  },
+  {
+    "id": "coding-089",
+    "category": "coding",
+    "title": "Multiplayer tic-tac-toe",
+    "prompt": "Let two browsers on your machine play through a small server that enforces the rules.",
+    "difficulty": "hard",
+    "estimatedMinutes": 240,
+    "tags": [
+      "python",
+      "web",
+      "long"
+    ],
+    "restrictions": [
+      "Standard library server using polling",
+      "Bind to localhost only"
+    ]
+  },
+  {
+    "id": "coding-090",
+    "category": "coding",
+    "title": "Snake in Rust",
+    "prompt": "Write a terminal Snake game in Rust.",
+    "difficulty": "hard",
+    "estimatedMinutes": 240,
+    "tags": [
+      "comfort-zone",
+      "game",
+      "long"
+    ],
+    "restrictions": [
+      "One terminal library at most",
+      "No unwrap in game logic"
     ]
   }
 ]
