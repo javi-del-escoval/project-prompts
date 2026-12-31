@@ -4,6 +4,7 @@ Draw a writing, skill learning or coding prompt. Static site: no build step, no 
 
 ## Features
 - Filters: time available, difficulty, and tags (any selected tag matches).
+- Mark as done: done prompts are left out of draws until you unmark them or tick **Include done prompts** under Filters. Stored in this browser only.
 - Copy: puts the whole card on the clipboard as Markdown. Needs `localhost` or HTTPS.
 - Dark mode: follows your device until you use the toggle.
 
@@ -70,4 +71,4 @@ Prompts are in `public/data/`.
 | `restrictions` | no | up to 3 |
 | `estimatedCostUSD` | skill only | 0 to 10 |
 
-Draw history is stored in your browser's `localStorage`. Clearing site data resets it.
+Draw history and done marks are stored in your browser's `localStorage`, by prompt `id`. Clearing site data resets them. Never reuse an old `id` for a new prompt.

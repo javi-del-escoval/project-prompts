@@ -4,7 +4,9 @@ import {
   drawPrompt,
   filterPrompts,
   normalizeHistory,
+  normalizeIds,
   toMarkdown,
+  toggleId,
 } from "../public/js/logic.js";
 
 const prompts = [{ id: "a" }, { id: "b" }, { id: "c" }];
@@ -85,4 +87,16 @@ test("Markdown includes every card field", () => {
 test("Markdown omits absent optional fields", () => {
   const prompt = { title: "T", prompt: "Do it.", difficulty: "hard", estimatedMinutes: 60 };
   assert.equal(toMarkdown(prompt, "Coding"), "## T\n\nCoding · Hard · 60 min\n\nDo it.\n");
+});
+
+test("toggling an id adds it, then removes it, without changing the input", () => {
+  const ids = ["a"];
+  assert.deepEqual(toggleId(ids, "b"), ["a", "b"]);
+  assert.deepEqual(toggleId(ids, "a"), []);
+  assert.deepEqual(ids, ["a"]);
+});
+
+test("bad stored done values are ignored", () => {
+  for (const value of [null, {}, "a", 3]) assert.deepEqual(normalizeIds(value), []);
+  assert.deepEqual(normalizeIds(["a", 1, null]), ["a"]);
 });

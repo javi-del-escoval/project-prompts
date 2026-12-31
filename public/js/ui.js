@@ -2,8 +2,10 @@ import {
   drawPrompt,
   filterPrompts,
   normalizeHistory,
+  normalizeIds,
   promptDetails,
   toMarkdown,
+  toggleId,
 } from "./logic.js";
 
 const CATEGORIES = {
@@ -40,6 +42,43 @@ function saveHistory(category, history) {
   }
 }
 
+let doneMemory = []; // fallback when localStorage is unavailable
+
+function loadDone() {
+  try {
+    const stored = localStorage.getItem("done");
+    if (stored) return normalizeIds(JSON.parse(stored));
+  } catch {
+    // Blocked storage or corrupt value: use the in-memory copy.
+  }
+  return doneMemory;
+}
+
+// Returns false if the change will not survive a reload.
+function saveDone(ids) {
+  doneMemory = ids;
+  try {
+    localStorage.setItem("done", JSON.stringify(ids));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function showDoneButton(prompt) {
+  $("done").textContent = loadDone().includes(prompt.id) ? "Unmark done" : "Mark as done";
+}
+
+function toggleDone() {
+  const ids = toggleId(loadDone(), current.id);
+  const saved = saveDone(ids);
+  showDoneButton(current);
+  const marked = ids.includes(current.id);
+  $("status").textContent =
+    (marked ? "Marked as done." : "No longer marked as done.") +
+    (saved ? "" : " It could not be saved and will be lost on reload.");
+}
+
 function fillList(list, items) {
   list.replaceChildren(
     ...items.map((text) => {
@@ -67,6 +106,7 @@ function showCard(prompt) {
   $("card").hidden = false;
   $("actions").hidden = false;
   $("copy-status").textContent = "";
+  showDoneButton(prompt);
   current = prompt;
 }
 
@@ -111,18 +151,26 @@ function showTagOptions(list) {
 
 // Updates the message and Clear button, and returns the eligible prompts.
 function checkFilters() {
-  const eligible = filterPrompts(prompts[active], readFilters());
-  const { maxMinutes, difficulties, tags } = readFilters();
+  const filters = readFilters();
+  const matching = filterPrompts(prompts[active], filters);
+  const done = $("include-done").checked ? [] : loadDone();
+  const eligible = matching.filter((p) => !done.includes(p.id));
+  const hidden = matching.length - eligible.length;
+  const { maxMinutes, difficulties, tags } = filters;
   const filtered = maxMinutes !== null || difficulties.length > 0 || tags.length > 0;
 
   $("clear-filters").hidden = !filtered;
-  if (eligible.length === 0) {
-    $("status").textContent = filtered ? "No prompts match these filters." : "No prompts in this category.";
-  } else if (filtered) {
-    $("status").textContent = eligible.length === 1 ? "1 prompt matches." : `${eligible.length} prompts match.`;
+  let message;
+  if (matching.length === 0) {
+    message = filtered ? "No prompts match these filters." : "No prompts in this category.";
+  } else if (eligible.length === 0) {
+    message = "All matching prompts are done. To draw them again, open Filters and include done prompts.";
   } else {
-    $("status").textContent = "Ready to draw.";
+    message = "Ready to draw.";
+    if (filtered) message = eligible.length === 1 ? "1 prompt matches." : `${eligible.length} prompts match.`;
+    if (hidden > 0) message += ` ${hidden} done hidden.`;
   }
+  $("status").textContent = message;
   return eligible;
 }
 
@@ -195,3 +243,4 @@ $("clear-filters").addEventListener("click", () => {
   drawButton.focus(); // the Clear button is now hidden
 });
 $("copy").addEventListener("click", copy);
+$("done").addEventListener("click", toggleDone);

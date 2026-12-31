@@ -37,6 +37,16 @@ export function filterPrompts(prompts, { maxMinutes, difficulties, tags }) {
   );
 }
 
+/** Returns the ids with this one added, or removed if it was already there. */
+export function toggleId(ids, id) {
+  return ids.includes(id) ? ids.filter((other) => other !== id) : [...ids, id];
+}
+
+/** Turns anything read from storage into a list of ids. */
+export function normalizeIds(value) {
+  return Array.isArray(value) ? value.filter((id) => typeof id === "string") : [];
+}
+
 /** The short facts shown under the title, in display order. */
 export function promptDetails(prompt, categoryLabel) {
   const details = [
@@ -63,7 +73,7 @@ export function toMarkdown(prompt, categoryLabel) {
 /** Turns anything read from storage into a valid history object. */
 export function normalizeHistory(value) {
   return {
-    seen: Array.isArray(value?.seen) ? value.seen.filter((id) => typeof id === "string") : [],
+    seen: normalizeIds(value?.seen),
     last: typeof value?.last === "string" ? value.last : null,
   };
 }
